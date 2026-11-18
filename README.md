@@ -6,17 +6,17 @@
 
 [完整详情与最新套餐](https://eoht.net/serve/airport/wuyou) · [机场仓库汇总](https://github.com/vpnshow/airport-summary)
 
-无忧链接（WuYou）是一项采用 VLESS 协议的机场订阅，常见叫法包括“无忧链接 VPN”“无忧链接梯子”和“无忧链接机场”。页面将 IPLC 列为主要线路，订阅中提供多组代理节点；选择时可先比较周期套餐和一次性流量方案，再核对本地网络表现。
-
 > [!NOTE]
 > **30 秒看懂无忧链接**
 >
-> - **最低门槛**：MINI 链接 40GB/月，年付 ¥79；另有 100GB 一次性流量包 ¥108。
-> - **核心特点**：线路与协议为 IPLC、VLESS，并提供多档月度流量。
-> - **优惠与场景**：页面列有 6.8 折码，但 MINI 年付套餐不参与；低频备用可重点比较一次性流量包。
+> [访问官网](https://eoht.net/serve/airport/wuyou) · [查看套餐与优惠](#wuyou-vpn-plans) · [查看历史测试图](#wuyou-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
-> [查看套餐与优惠](#wuyou-vpn-plans) · [查看历史测试图](#wuyou-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> - **入门方案**：MINI 链接 ¥79/年、40GB/月，需一次支付全年费用；另有一次性 ¥108、总计 100GB 的流量包，不按月重置。
+> - **线路与使用**：采用 IPLC 线路与 VLESS 协议，订阅可导入兼容客户端；套餐节点均为 1 倍率，可按月度用量或低频备用需求选择。
+> - **优惠条件**：页面列有 6.8 折码，**MINI 年付套餐不参与**；购买前核对所选套餐的有效期、优惠适用范围与结算金额。
 >
+
+无忧链接（WuYou）是一项采用 VLESS 协议的机场订阅，常见叫法包括“无忧链接 VPN”“无忧链接梯子”和“无忧链接机场”。页面将 IPLC 列为主要线路，订阅中提供多组代理节点；选择时可先比较周期套餐和一次性流量方案，再核对本地网络表现。
 
 <a id="wuyou-official-website"></a>
 
