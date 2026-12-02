@@ -9,7 +9,7 @@
 > [!NOTE]
 > **30 秒看懂无忧链接**
 >
-> [访问官网](https://eoht.net/serve/airport/wuyou) · [查看套餐与优惠](#wuyou-vpn-plans) · [查看历史测试图](#wuyou-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> <a href="https://eoht.net/serve/airport/wuyou" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠](#wuyou-vpn-plans) · [查看历史测试图](#wuyou-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：MINI 链接 ¥79/年、40GB/月，需一次支付全年费用；另有一次性 ¥108、总计 100GB 的流量包，不按月重置。
 > - **线路与使用**：采用 IPLC 线路与 VLESS 协议，订阅可导入兼容客户端；套餐节点均为 1 倍率，可按月度用量或低频备用需求选择。
