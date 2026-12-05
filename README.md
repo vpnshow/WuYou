@@ -1,6 +1,6 @@
 <a id="wuyou-vpn-review"></a>
 
-# 无忧链接(WuYou)VPN官网注册地址｜真实测速｜价格与套餐详解
+# 无忧链接机场（WuYou）VPN评测：官网入口、月付套餐与年包优惠限制
 
 ![无忧链接(WuYou)](https://i.eoht.net/logo/wuyou_logo.webp)
 
@@ -11,12 +11,12 @@
 >
 > <a href="https://eoht.net/serve/airport/wuyou" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠](#wuyou-vpn-plans) · [查看历史测试图](#wuyou-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
-> - **入门方案**：MINI 链接 ¥79/年、40GB/月，需一次支付全年费用；另有一次性 ¥108、总计 100GB 的流量包，不按月重置。
+> - **月付与年付**：舒心链接 ¥19/月，100GB/月。MINI 链接 ¥79/年，40GB/月，需一次付清。
 > - **线路与使用**：采用 IPLC 线路与 VLESS 协议，订阅可导入兼容客户端；套餐节点均为 1 倍率，可按月度用量或低频备用需求选择。
-> - **优惠条件**：页面列有 6.8 折码，**MINI 年付套餐不参与**；购买前核对所选套餐的有效期、优惠适用范围与结算金额。
+> - **新人优惠**：`wuyou666` 享 6.8 折，可用于符合条件的年付套餐，**¥79 的 MINI 年包除外**。
 >
 
-无忧链接（WuYou）是一项采用 VLESS 协议的机场订阅，常见叫法包括“无忧链接 VPN”“无忧链接梯子”和“无忧链接机场”。页面将 IPLC 列为主要线路，订阅中提供多组代理节点；选择时可先比较周期套餐和一次性流量方案，再核对本地网络表现。
+无忧链接（WuYou）提供 IPLC 专线与 VLESS 订阅。月付和年付套餐按月提供流量，偶尔使用也可一次购买 ¥108 的 100GB 流量包，用完为止。
 
 <a id="wuyou-official-website"></a>
 
@@ -46,7 +46,7 @@
 |    审计策略    |                       据机场说明，不记录日志且不屏蔽 BT 下载                        |
 
 - 提供轻量级套餐，MINI 年付套餐折合约 ¥6.58/月，适合低流量用户；
-- 订阅支持 iOS、Android、Windows 与 macOS 等平台；
+- 订阅支持 iOS、Android、Windows 与 macOS，可[按设备查看客户端下载与订阅导入教程](https://eoht.net/serve/antiwall/summary)。
 - 套餐节点均为 1 倍率；
 - 支持跨境电商、TikTok 运营与直播等使用场景；
 - 支持 **ChatGPT、Gemini、TikTok、Netflix、Disney+、YouTube** 等服务；
@@ -60,7 +60,7 @@
 > **新用户优惠**
 >
 > - **6.8 折优惠码**：`wuyou666`
-> - **适用范围**：MINI 链接年付 ¥79 套餐不支持；其他套餐以结算页面显示为准。
+> - **适用范围**：限新用户，符合条件的年付套餐按表列年付价再打 6.8 折，MINI 链接 ¥79 年包不参与。
 > - **新手建议**：轻度使用选 **MINI 链接 / 舒心链接**，日常流媒体与 AI 工具可选 **省心链接**，大流量需求可选 **随心链接 / 忘忧链接**。
 >
 
@@ -111,9 +111,9 @@ MINI 链接按月提供 40GB 流量，但需一次支付 ¥79 年费；一次性
 
 ### 无忧链接(WuYou)VPN优惠码适用于哪些套餐？
 
-页面说明 MINI 链接年付 ¥79 不支持 6.8 折码，其他套餐的适用范围和实时价格应以结算页为准，不宜只按标称折扣推算最终金额。
+`wuyou666` 限新用户。MINI 链接 ¥79 年包不参与，购买符合条件的常规年付套餐可在年付标价上再打 6.8 折。
 
-还可比较同样提供一次性流量包的[Sogo云](https://eoht.net/serve/airport/sogo)和[星岛梦](https://eoht.net/serve/airport/xdm)，并查看[线路选择](https://eoht.net/serve/routes/selection)、[流媒体指南](https://eoht.net/streaming/summary)、[AI 指南](https://eoht.net/ai/summary)及[客户端教程](https://eoht.net/serve/antiwall/summary)。机场订阅与数字账号属于不同服务；如有数字账号需求，可另行查看[账号合租与数字账号指南](https://eoht.net/serve/sharing/account-sharing-guide)。
+还可比较同样提供一次性流量包的[Sogo云](https://eoht.net/serve/airport/sogo)和[星岛梦](https://eoht.net/serve/airport/xdm)，并查看[线路选择](https://eoht.net/serve/routes/selection)、[流媒体指南](https://eoht.net/streaming/summary)及[AI 指南](https://eoht.net/ai/summary)。机场订阅与数字账号属于不同服务；如有数字账号需求，可另行查看[账号合租与数字账号指南](https://eoht.net/serve/sharing/account-sharing-guide)。
 
 [立即购买无忧链接套餐](https://eoht.net/serve/airport/wuyou)
 
